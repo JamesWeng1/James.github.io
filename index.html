@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IGCSE Geography: Rivers</title>
+  <meta name="description" content="IGCSE Geography revision website on rivers: processes, landforms, flooding, and exam tips." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --muted:#9fb0d0;
+      --text:#eaf0ff;
+      --accent:#4fd1c5;
+      --accent2:#60a5fa;
+      --warn:#fbbf24;
+      --good:#34d399;
+      --bad:#fb7185;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+      --radius:16px;
+      --max: 1050px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background:
+        radial-gradient(900px 500px at 10% 10%, rgba(96,165,250,.22), transparent 60%),
+        radial-gradient(800px 500px at 90% 20%, rgba(79,209,197,.18), transparent 60%),
+        radial-gradient(900px 700px at 50% 100%, rgba(251,191,36,.10), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.65);
+      border-bottom: 1px solid rgba(159,176,208,.15);
+    }
+    .topbar-inner{max-width:var(--max); margin:0 auto; padding:14px 24px; display:flex; gap:12px; align-items:center}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .logo{
+      width:36px; height:36px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display:grid; place-items:center;
+      box-shadow: var(--shadow);
+      font-weight:900;
+    }
+    nav{margin-left:auto; display:flex; gap:10px; flex-wrap:wrap}
+    nav a{
+      text-decoration:none;
+      padding:8px 10px;
+      border-radius:12px;
+      color:var(--muted);
+      border:1px solid rgba(159,176,208,.12);
+      background: rgba(17,26,46,.35);
+    }
+    nav a:hover{color:var(--text); border-color: rgba(79,209,197,.35)}
+    .hero{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      margin-top:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){ .hero{grid-template-columns: 1fr} nav{display:none} }
+    .card{
+      background: rgba(17,26,46,.72);
+      border:1px solid rgba(159,176,208,.14);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .hero h1{margin:0 0 6px; font-size: clamp(28px, 3.5vw, 44px); line-height:1.15}
+    .sub{color:var(--muted); margin:0}
+    .chips{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .chip{
+      padding:7px 10px;
+      border-radius:999px;
+      font-size: 13px;
+      color: var(--text);
+      background: rgba(96,165,250,.12);
+      border:1px solid rgba(96,165,250,.22);
+    }
+    .chip.alt{background: rgba(79,209,197,.12); border-color: rgba(79,209,197,.22)}
+    .chip.warn{background: rgba(251,191,36,.12); border-color: rgba(251,191,36,.22)}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top:14px;
+    }
+    .col-7{grid-column: span 7}
+    .col-5{grid-column: span 5}
+    .col-6{grid-column: span 6}
+    .col-12{grid-column: span 12}
+    @media (max-width: 900px){
+      .col-7,.col-5,.col-6{grid-column: span 12}
+    }
+    h2{margin:0 0 10px; font-size: 22px}
+    h3{margin:14px 0 6px; font-size: 16px}
+    .muted{color: var(--muted)}
+    .toc a{display:block; text-decoration:none; padding:10px 12px; border-radius:12px; color: var(--muted); border:1px solid rgba(159,176,208,.12); margin-bottom:10px; background: rgba(17,26,46,.35)}
+    .toc a:hover{color:var(--text); border-color: rgba(96,165,250,.35)}
+    .pill{
+      display:inline-block;
+      font-size:12px;
+      padding:2px 8px;
+      border-radius:999px;
+      border:1px solid rgba(159,176,208,.18);
+      color: var(--muted);
+      margin-left:6px;
+    }
+    .two{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+    }
+    @media (max-width: 700px){ .two{grid-template-columns:1fr} }
+    ul{margin:8px 0 0 18px}
+    .kbd{
+      font-family: var(--mono);
+      font-size: 12px;
+      padding:2px 6px;
+      border-radius:8px;
+      border:1px solid rgba(159,176,208,.18);
+      background: rgba(0,0,0,.2);
+    }
+    .callout{
+      border-left: 4px solid var(--accent2);
+      background: rgba(96,165,250,.08);
+      padding:12px 12px;
+      border-radius: 12px;
+    }
+    .callout.warn{border-left-color: var(--warn); background: rgba(251,191,36,.10)}
+    .callout.good{border-left-color: var(--good); background: rgba(52,211,153,.10)}
+    .callout.bad{border-left-color: var(--bad); background: rgba(251,113,133,.10)}
+    .table{
+      width:100%;
+      border-collapse: separate;
+      border-spacing:0;
+      overflow:hidden;
+      border-radius: 14px;
+      border:1px solid rgba(159,176,208,.16);
+      background: rgba(17,26,46,.35);
+    }
+    .table th, .table td{
+      padding:10px 12px;
+      border-bottom:1px solid rgba(159,176,208,.12);
+      vertical-align:top;
+    }
+    .table th{color: var(--text); text-align:left; background: rgba(0,0,0,.15)}
+    .table tr:last-child td{border-bottom:none}
+    .btnrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    button{
+      cursor:pointer;
+      border:none;
+      border-radius: 12px;
+      padding:10px 12px;
+      font-weight:700;
+      color: #06101b;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: var(--shadow);
+    }
+    button.secondary{
+      color: var(--text);
+      background: rgba(17,26,46,.35);
+      border:1px solid rgba(159,176,208,.18);
+      box-shadow:none;
+    }
+    .quiz{
+      display:grid;
+      gap:10px;
+      margin-top:10px;
+    }
+    .q{
+      padding:12px;
+      border-radius: 14px;
+      border:1px solid rgba(159,176,208,.14);
+      background: rgba(17,26,46,.35);
+    }
+    .q label{display:block; margin:6px 0; color: var(--muted)}
+    .result{
+      margin-top:10px;
+      padding:12px;
+      border-radius: 14px;
+      border:1px solid rgba(159,176,208,.14);
+      background: rgba(0,0,0,.18);
+      display:none;
+    }
+    footer{
+      margin:26px 0 10px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align:center;
+    }
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo">🌊</div>
+        <div>
+          <div style="font-size:14px; color:var(--muted); font-weight:700;">IGCSE Geography</div>
+          <div style="font-size:16px; font-weight:900;">Rivers Revision</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#profile">River profile</a>
+        <a href="#processes">Processes</a>
+        <a href="#erosion">Erosion</a>
+        <a href="#deposition">Deposition</a>
+        <a href="#floods">Flooding</a>
+        <a href="#exam">Exam tips</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="card">
+        <h1>IGCSE Geography: Rivers</h1>
+        <p class="sub">Everything you need for exam revision: river profiles, processes, landforms, flooding & management, and quick exam tips.</p>
+
+        <div class="chips">
+          <span class="chip">Upper → Middle → Lower course</span>
+          <span class="chip alt">Erosion • Transport • Deposition</span>
+          <span class="chip warn">Landforms + exam answers</span>
+        </div>
+
+        <div class="btnrow">
+          <button onclick="document.querySelector('#quiz').scrollIntoView({behavior:'smooth'})">Try the quick quiz</button>
+          <button class="secondary" onclick="window.print()">Print notes</button>
+        </div>
+
+        <p class="muted small" style="margin-top:12px;">
+          Tip: Replace the diagram placeholders with your own images (screenshots from your notes) for top marks.
+        </p>
+      </div>
+
+      <div class="card toc">
+        <h2>Contents</h2>
+        <a href="#profile">1) River Profile <span class="pill">course changes</span></a>
+        <a href="#processes">2) River Processes <span class="pill">ERT</span></a>
+        <a href="#erosion">3) Landforms of Erosion <span class="pill">waterfalls</span></a>
+        <a href="#deposition">4) Landforms of Deposition <span class="pill">meanders</span></a>
+        <a href="#floods">5) Flooding & Management <span class="pill">hard/soft</span></a>
+        <a href="#exam">6) Exam Tips <span class="pill">PEEL</span></a>
+        <a href="#quiz">7) Mini Quiz <span class="pill">self-check</span></a>
+      </div>
+    </section>
+
+    <section id="profile" class="grid">
+      <div class="card col-7">
+        <h2>1) River Profile (Upper, Middle, Lower)</h2>
+        <p class="muted">As a river flows from its <b>source</b> to its <b>mouth</b>, the channel becomes wider, deeper, and smoother. The slope becomes gentler.</p>
+
+        <div class="two">
+          <div class="callout">
+            <h3>Upper course</h3>
+            <ul>
+              <li>Steep gradient</li>
+              <li>Narrow, shallow channel</li>
+              <li><b>Vertical erosion</b> dominates</li>
+              <li>Landforms: V-shaped valleys, interlocking spurs, waterfalls</li>
+            </ul>
+          </div>
+          <div class="callout">
+            <h3>Middle course</h3>
+            <ul>
+              <li>Gentler gradient</li>
+              <li>Wider, deeper channel</li>
+              <li><b>Lateral erosion</b> increases</li>
+              <li>Landforms: meanders begin, river cliff & slip-off slope</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:12px;">
+          <h3>Lower course</h3>
+          <ul>
+            <li>Very gentle gradient</li>
+            <li>Widest, deepest channel</li>
+            <li><b>Deposition</b> dominates</li>
+            <li>Landforms: floodplains, levees, deltas/estuaries</li>
+          </ul>
+        </div>
+
+        <p class="muted small">Diagram placeholder: add a “long profile” diagram here.</p>
+      </div>
+
+      <div class="card col-5">
+        <h2>Key Vocabulary</h2>
+        <table class="table">
+          <tr><th>Term</th><th>Meaning</th></tr>
+          <tr><td><b>Gradient</b></td><td>The steepness of the river slope.</td></tr>
+          <tr><td><b>Discharge</b></td><td>Volume of water flowing per second (m³/s).</td></tr>
+          <tr><td><b>Load</b></td><td>Material carried by the river (rocks/silt).</td></tr>
+          <tr><td><b>Channel</b></td><td>The path the river flows in.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="processes" class="grid">
+      <div class="card col-12">
+        <h2>2) River Processes (ERT)</h2>
+        <p class="muted">Rivers shape land using three main processes: <b>Erosion</b>, <b>Transportation</b>, and <b>Deposition</b>.</p>
+
+        <div class="two">
+          <div class="callout good">
+            <h3>Erosion (wearing away)</h3>
+            <ul>
+              <li><b>Hydraulic action</b>: force of water breaks rock</li>
+              <li><b>Abrasion</b>: load scrapes bed/banks</li>
+              <li><b>Attrition</b>: rocks collide → smaller/rounder</li>
+              <li><b>Solution</b>: minerals dissolve</li>
+            </ul>
+          </div>
+
+          <div class="callout">
+            <h3>Transportation (moving load)</h3>
+            <ul>
+              <li><b>Traction</b>: rolling large rocks</li>
+              <li><b>Saltation</b>: bouncing pebbles</li>
+              <li><b>Suspension</b>: fine particles carried</li>
+              <li><b>Solution</b>: dissolved material</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout warn" style="margin-top:12px;">
+          <h3>Deposition (dropping load)</h3>
+          <p>Happens when the river <b>loses energy</b> (e.g., gradient becomes gentler, discharge falls, or friction increases).</p>
+          <p class="muted small">Remember: slower water → less carrying power → more deposition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="erosion" class="grid">
+      <div class="card col-6">
+        <h2>3) Landforms of Erosion</h2>
+
+        <h3>Waterfalls</h3>
+        <ol>
+          <li>Hard rock lies over soft rock.</li>
+          <li>Soft rock erodes faster → a step forms.</li>
+          <li>Plunge pool forms; undercutting happens.</li>
+          <li>Overhang collapses → waterfall retreats → gorge forms.</li>
+        </ol>
+
+        <h3>V-shaped valleys</h3>
+        <ul>
+          <li>Form in upper course due to strong vertical erosion.</li>
+          <li>Weathering + mass movement steepen the sides.</li>
+        </ul>
+
+        <p class="muted small">Diagram placeholder: add waterfall & gorge formation diagram here.</p>
+      </div>
+
+      <div class="card col-6">
+        <h2>4) Quick Comparison</h2>
+        <table class="table">
+          <tr><th>Feature</th><th>Upper course</th><th>Lower course</th></tr>
+          <tr><td>Erosion type</td><td>Vertical</td><td>Lateral / deposition</td></tr>
+          <tr><td>Channel</td><td>Narrow, rough</td><td>Wide, smooth</td></tr>
+          <tr><td>Landforms</td><td>Waterfalls, V-valleys</td><td>Floodplains, levees, deltas</td></tr>
+        </table>
+
+        <div class="callout" style="margin-top:12px;">
+          <b>Exam tip:</b> In 6–8 mark questions, compare upper vs lower course clearly (gradient, channel, processes, landforms).
+        </div>
+      </div>
+    </section>
+
+    <section id="deposition" class="grid">
+      <div class="card col-12">
+        <h2>5) Landforms of Deposition</h2>
+
+        <div class="two">
+          <div>
+            <h3>Meanders</h3>
+            <ul>
+              <li>Outer bend: faster flow → <b>erosion</b> → river cliff</li>
+              <li>Inner bend: slower flow → <b>deposition</b> → slip-off slope</li>
+            </ul>
+
+            <h3>Oxbow lakes</h3>
+            <ol>
+              <li>Meander neck narrows due to erosion.</li>
+              <li>Flood cuts through the neck.</li>
+              <li>Deposition seals the ends → oxbow lake forms.</li>
+            </ol>
+          </div>
+
+          <div>
+            <h3>Floodplains & levees</h3>
+            <ul>
+              <li>Floodwater spreads out and slows down.</li>
+              <li>Heavier material drops first → natural levees build.</li>
+              <li>Fine silt spreads across floodplain → fertile soil.</li>
+            </ul>
+
+            <h3>Deltas</h3>
+            <ul>
+              <li>Form where river meets sea/lake.</li>
+              <li>Deposition creates new land; river splits into distributaries.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="muted small">Diagram placeholder: add meander + oxbow lake diagram here.</p>
+      </div>
+    </section>
+
+    <section id="floods" class="grid">
+      <div class="card col-7">
+        <h2>6) Flooding & River Management</h2>
+
+        <h3>Causes of flooding</h3>
+        <ul>
+          <li>Heavy rainfall / storms</li>
+          <li>Snowmelt</li>
+          <li>Urbanisation (more impermeable surfaces)</li>
+          <li>Deforestation (less interception)</li>
+        </ul>
+
+        <h3>Effects</h3>
+        <div class="two">
+          <div class="callout good">
+            <b>Positive</b>
+            <ul>
+              <li>Fertile soil</li>
+              <li>Refills groundwater</li>
+            </ul>
+          </div>
+          <div class="callout bad">
+            <b>Negative</b>
+            <ul>
+              <li>Damage to homes/infrastructure</li>
+              <li>Disease & water contamination</li>
+              <li>Economic loss</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-5">
+        <h2>Hard vs Soft Engineering</h2>
+        <table class="table">
+          <tr><th>Type</th><th>Examples</th><th>Notes</th></tr>
+          <tr>
+            <td><b>Hard</b></td>
+            <td>Dams, levees, flood walls, channel straightening</td>
+            <td>Often effective but expensive; can harm ecosystems.</td>
+          </tr>
+          <tr>
+            <td><b>Soft</b></td>
+            <td>Flood warnings, floodplain zoning, afforestation, river restoration</td>
+            <td>More sustainable; may not prevent all floods.</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="exam" class="grid">
+      <div class="card col-12">
+        <h2>7) Exam Tips</h2>
+        <div class="two">
+          <div class="callout">
+            <h3>Use PEEL</h3>
+            <p><b>P</b>oint → <b>E</b>vidence → <b>E</b>xplain → <b>L</b>ink back to the question</p>
+            <p class="muted small">Even without a case study, you can use clear process explanations as “evidence”.</p>
+          </div>
+          <div class="callout warn">
+            <h3>Learn command words</h3>
+            <ul>
+              <li><b>Describe</b>: say what you see</li>
+              <li><b>Explain</b>: give reasons (because…)</li>
+              <li><b>Compare</b>: similarities + differences</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:12px;">
+          <h3>Model 4-mark answer: Waterfall formation</h3>
+          <p>
+            A waterfall forms when hard rock lies above soft rock. The soft rock erodes faster by hydraulic action and abrasion, creating a step.
+            Water falling over the step forms a plunge pool and undercuts the hard rock, causing an overhang. The overhang collapses and the waterfall retreats upstream, leaving a gorge.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="grid">
+      <div class="card col-12">
+        <h2>Mini Quiz (self-check)</h2>
+        <p class="muted">Answer and click <span class="kbd">Mark</span>.</p>
+
+        <div class="quiz">
+          <div class="q">
+            <b>1)</b> Which process is mainly responsible for forming floodplains?
+            <label><input type="radio" name="q1" value="a"> Erosion</label>
+            <label><input type="radio" name="q1" value="b"> Deposition</label>
+            <label><input type="radio" name="q1" value="c"> Hydraulic action only</label>
+          </div>
+
+          <div class="q">
+            <b>2)</b> Saltation means…
+            <label><input type="radio" name="q2" value="a"> Rolling large rocks</label>
+            <label><input type="radio" name="q2" value="b"> Bouncing pebbles</label>
+            <label><input type="radio" name="q2" value="c"> Dissolved load</label>
+          </div>
+
+          <div class="q">
+            <b>3)</b> Where is erosion fastest in a meander?
+            <label><input type="radio" name="q3" value="a"> Inner bend</label>
+            <label><input type="radio" name="q3" value="b"> Outer bend</label>
+            <label><input type="radio" name="q3" value="c"> Straight channel only</label>
+          </div>
+        </div>
+
+        <div class="btnrow">
+          <button onclick="markQuiz()">Mark</button>
+          <button class="secondary" onclick="resetQuiz()">Reset</button>
+        </div>
+
+        <div id="quizResult" class="result"></div>
+      </div>
+    </section>
+
+    <footer>
+      Made for IGCSE Geography revision • Edit text + add your own diagrams • © You
+    </footer>
+  </main>
+
+  <script>
+    function getAnswer(name){
+      const picked = document.querySelector('input[name="'+name+'"]:checked');
+      return picked ? picked.value : null;
+    }
+
+    function markQuiz(){
+      const answers = { q1:"b", q2:"b", q3:"b" };
+      let score = 0;
+      let total = Object.keys(answers).length;
+      let missing = [];
+
+      for (const q in answers){
+        const a = getAnswer(q);
+        if (!a) missing.push(q);
+        if (a === answers[q]) score++;
+      }
+
+      const box = document.getElementById("quizResult");
+      box.style.display = "block";
+
+      if (missing.length){
+        box.innerHTML = "Please answer all questions first: <b>" + missing.join(", ") + "</b>.";
+        return;
+      }
+
+      let msg = "<b>Your score: " + score + "/" + total + "</b><br><br>";
+      msg += "Answers: q1 = Deposition, q2 = Bouncing pebbles, q3 = Outer bend.";
+      box.innerHTML = msg;
+    }
+
+    function resetQuiz(){
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+      const box = document.getElementById("quizResult");
+      box.style.display = "none";
+      box.innerHTML = "";
+    }
+  </script>
+</body>
+</html>
